@@ -1,11 +1,14 @@
 # PHONEPE FINTECH ANALYTICS DASHBOARD
 
+<img width="1326" height="791" alt="Landing" src="https://github.com/user-attachments/assets/4d88e270-3b9a-48b4-9486-62665e818c51" />
+
 ## Problem Statement
 This dashboard analyzes PhonePe’s fintech operations, including digital payments, money transfers, insurance services, recharge transactions, and loan activities. It helps businesses monitor transaction performance, payment success rates, failed transaction patterns, and service-wise revenue trends to improve operational efficiency and customer experience using data-driven insights.
 
 ---
 
-<img width="1362" height="767" alt="LandingPage" src="YOUR_IMAGE_LINK_HERE" />
+<img width="1416" height="798" alt="Home" src="https://github.com/user-attachments/assets/5d0a9196-a676-40a3-9cf4-f931f5dee230" />
+
 
 # Dashboard Insights
 
@@ -32,6 +35,9 @@ This dashboard analyzes PhonePe’s fintech operations, including digital paymen
 
 ---
 
+<img width="1408" height="787" alt="Insurance" src="https://github.com/user-attachments/assets/321f262a-70a5-4706-baf9-f087bf7252ce" />
+
+
 ## [2] Service-Wise Revenue Analysis
 
 ### Services Included
@@ -48,6 +54,9 @@ This dashboard analyzes PhonePe’s fintech operations, including digital paymen
 → Diversified fintech services help improve platform ecosystem growth.
 
 ---
+
+<img width="1416" height="798" alt="Loans" src="https://github.com/user-attachments/assets/ed6012c0-d862-4091-b546-ddc2c3c72335" />
+
 
 ## [3] Monthly Transaction Trend Analysis
 
@@ -79,7 +88,7 @@ This dashboard analyzes PhonePe’s fintech operations, including digital paymen
 
 ---
 
-<img width="1372" height="767" alt="Insurance" src="YOUR_IMAGE_LINK_HERE" />
+<img width="1421" height="799" alt="MoneyTransfer" src="https://github.com/user-attachments/assets/9104afa9-b9d2-4e9c-ae00-91ca1ddd845d" />
 
 # Insurance Dashboard Analysis
 
